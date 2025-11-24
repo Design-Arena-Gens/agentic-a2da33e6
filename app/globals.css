@@ -1,0 +1,226 @@
+:root {
+  --shade-0: #041510;
+  --shade-1: #0b2f24;
+  --shade-2: #144332;
+  --shade-3: #1f5a43;
+  --accent-0: #62ff8e;
+  --accent-1: #89ffbd;
+  --accent-2: #c1ffd9;
+  --glow: rgba(98, 255, 142, 0.28);
+  font-family: var(--font-primary), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  background-color: var(--shade-0);
+  color: #f8fff6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: radial-gradient(circle at 20% 20%, rgba(137, 255, 189, 0.12), transparent 60%),
+    radial-gradient(circle at 80% 10%, rgba(98, 255, 142, 0.1), transparent 55%),
+    var(--shade-0);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main {
+  width: 100%;
+}
+
+.gradient-ring {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(137, 255, 189, 0.08), transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.glass {
+  background: rgba(11, 47, 36, 0.82);
+  border: 1px solid rgba(137, 255, 189, 0.2);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(98, 255, 142, 0.12);
+  border: 1px solid rgba(98, 255, 142, 0.35);
+  color: var(--accent-1);
+  font-size: 0.88rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cta-button {
+  padding: 0.95rem 2.6rem;
+  border-radius: 999px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cta-button.primary {
+  background: linear-gradient(135deg, var(--accent-0), var(--accent-1));
+  color: var(--shade-1);
+  box-shadow: 0 18px 35px rgba(98, 255, 142, 0.25);
+}
+
+.cta-button.primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 45px rgba(98, 255, 142, 0.35);
+}
+
+.cta-button.secondary {
+  background: rgba(20, 67, 50, 0.7);
+  color: var(--accent-2);
+  border: 1px solid rgba(137, 255, 189, 0.24);
+}
+
+.cta-button.secondary:hover {
+  transform: translateY(-3px);
+  border-color: rgba(137, 255, 189, 0.5);
+}
+
+.section-title {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 600;
+  color: var(--accent-2);
+  margin-bottom: 1.5rem;
+}
+
+.section-sub {
+  color: rgba(193, 255, 217, 0.68);
+  font-size: 1.1rem;
+  max-width: 620px;
+}
+
+.feature-grid {
+  display: grid;
+  gap: 1.8rem;
+  margin-top: 2.4rem;
+}
+
+@media (min-width: 960px) {
+  .feature-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.feature-card {
+  padding: 2rem;
+  border-radius: 1.6rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(98, 255, 142, 0.24), transparent 55%);
+  opacity: 0.6;
+}
+
+.feature-card h3 {
+  font-size: 1.4rem;
+  margin: 0 0 0.8rem;
+  color: var(--accent-1);
+}
+
+.feature-card p {
+  color: rgba(193, 255, 217, 0.72);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.metrics {
+  display: grid;
+  gap: 1.2rem;
+  margin-top: 2.8rem;
+}
+
+@media (min-width: 768px) {
+  .metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.metric-card {
+  padding: 1.6rem 1.8rem;
+  border-radius: 1.4rem;
+  border: 1px solid rgba(98, 255, 142, 0.18);
+  background: rgba(4, 21, 16, 0.92);
+  box-shadow: inset 0 0 0 1px rgba(98, 255, 142, 0.05);
+}
+
+.metric-value {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--accent-0);
+  margin-bottom: 0.4rem;
+}
+
+.timeline {
+  margin-top: 3rem;
+  border-left: 2px solid rgba(98, 255, 142, 0.25);
+  padding-left: 1.6rem;
+  position: relative;
+}
+
+.timeline-step {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.timeline-step::before {
+  content: "";
+  position: absolute;
+  left: -2.1rem;
+  top: 0.3rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--accent-0);
+  box-shadow: 0 0 0 6px rgba(98, 255, 142, 0.18);
+}
+
+.timeline-step h4 {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+  color: var(--accent-1);
+}
+
+.timeline-step p {
+  margin: 0;
+  color: rgba(193, 255, 217, 0.68);
+  line-height: 1.6;
+}
+
+footer {
+  padding: 2.5rem 0 3.5rem;
+  text-align: center;
+  color: rgba(193, 255, 217, 0.52);
+  font-size: 0.95rem;
+}

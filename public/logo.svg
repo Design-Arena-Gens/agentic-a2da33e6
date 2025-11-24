@@ -1,0 +1,19 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#62FF8E" />
+      <stop offset="60%" stop-color="#89FFBD" />
+      <stop offset="100%" stop-color="#C1FFD9" />
+    </linearGradient>
+    <radialGradient id="innerGlow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="rgba(137, 255, 189, 0.9)" />
+      <stop offset="100%" stop-color="rgba(98, 255, 142, 0)" />
+    </radialGradient>
+  </defs>
+  <rect x="24" y="24" width="208" height="208" rx="54" fill="rgba(11, 47, 36, 0.78)" stroke="rgba(137, 255, 189, 0.35)" stroke-width="4" />
+  <circle cx="128" cy="108" r="70" fill="url(#innerGlow)" />
+  <path d="M128 48c40 12 70 50 70 95s-30 76-70 84c-40-8-70-39-70-84s30-83 70-95z" fill="url(#leafGradient)" />
+  <path d="M128 78c-20 20-32 45-32 71 9-13 21-24 36-29s30-5 44 0c-8-22-24-36-48-42z" fill="rgba(4, 21, 16, 0.45)" />
+  <path d="M106 96c13 15 20 33 20 52-16-12-27-26-34-42-7-16-9-32-7-48 6 12 13 23 21 38z" fill="rgba(193, 255, 217, 0.22)" />
+  <path d="M148 118c-26 14-44 36-52 65 16-19 33-29 52-32 19-3 36 1 52 12-17-22-33-37-52-45z" fill="rgba(4, 21, 16, 0.6)" />
+</svg>
